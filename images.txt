@@ -1,5 +1,5 @@
 
-ghcr.io/niko1221/strata:0.2.28-cuda13
+ghcr.io/niko1221/strata:0.2.27-cuda13
 
 yanwk/comfyui-boot:cu130-megapak-pt211-20261202
 yanwk/comfyui-boot:cu126-megapak-20261202
