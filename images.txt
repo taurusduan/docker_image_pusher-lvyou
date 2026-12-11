@@ -1,9 +1,7 @@
-pgvector/pgvector:pg16
+yanwk/comfyui-boot:cu130-megapak-pt211-20261209
+yanwk/comfyui-boot:cu126-megapak-20261209
 
 ghcr.io/niko1221/strata:0.2.29-cuda13
-
-yanwk/comfyui-boot:cu130-megapak-pt211-20261202
-yanwk/comfyui-boot:cu126-megapak-20261202
 
 searxng/searxng
 paulgoio/searxng:production
