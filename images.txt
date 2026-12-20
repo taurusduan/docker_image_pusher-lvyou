@@ -1,7 +1,7 @@
-yanwk/comfyui-boot:cu130-megapak-pt211-20261209
-yanwk/comfyui-boot:cu126-megapak-20261209
+yanwk/comfyui-boot:cu130-megapak-pt211-20261215
+yanwk/comfyui-boot:cu126-megapak-20261215
 
-ghcr.io/taurusduan/strata:0.2.33-cuda13
+ghcr.io/taurusduan/strata:0.2.35-cuda13
 
 searxng/searxng
 paulgoio/searxng:production
