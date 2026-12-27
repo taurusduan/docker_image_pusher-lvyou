@@ -1,5 +1,4 @@
 yanwk/comfyui-boot:cu130-megapak-pt211-20261215
-yanwk/comfyui-boot:cu126-megapak-20261215
 
 ghcr.io/taurusduan/strata:0.2.44-cuda13
 
