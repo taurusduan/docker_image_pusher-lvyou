@@ -1,7 +1,7 @@
 yanwk/comfyui-boot:cu130-megapak-pt211-20261224
 yanwk/comfyui-boot:cu126-megapak-20261224
 
-ghcr.io/niko1221/strata:0.2.44-cuda13
+ghcr.io/niko1221/strata:0.2.46-cuda13
 ghcr.io/niko1221/strata:0.2.13-cuda13
 
 searxng/searxng
